@@ -53,7 +53,7 @@ does. Pick one per repo and keep it.
 - A client page is a server `page.tsx` that renders the feature's
   `"use client"` `<Name>Screen`. The route can then still export
   `metadata`, and the client boundary stays where the interactivity is.
-- A server page whose markup grows past ~150 lines splits its sections
+- A server page whose markup grows past ~200 lines splits its sections
   into `features/<feature>/components/`.
 - Default exports only where Next.js requires them (pages, layouts,
   route files); named exports everywhere else.
