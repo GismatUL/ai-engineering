@@ -89,4 +89,7 @@ does. Pick one per repo and keep it.
   must pass.
 - A structural refactor must not change output: compare the prerendered
   HTML of every static route before and after (ignoring hashed asset
-  names), and check the interactive routes in a browser.
+  names) **and the generated CSS** (Tailwind only emits classes from the
+  folders in its `content` globs — moving files into a new folder such as
+  `features/` must add it there), then check the interactive routes in a
+  browser.
