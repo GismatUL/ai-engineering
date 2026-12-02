@@ -12,8 +12,8 @@ Follow @../../../rules/task-management.md and @../../../rules/git-workflow.md.
    `docs` — from what the task actually is. Ask if the type is genuinely
    ambiguous.
 2. `git fetch origin`, then create the branch from the remote:
-   `git checkout -b <type>/<slug> origin/master`. Never branch from local
-   master or an existing feature branch.
+   `git checkout -b <type>/<slug> origin/<default>`. Never branch from local
+   default branch or an existing feature branch.
 3. If `.claude/tasks/Pending/` doesn't exist in this project yet, create it.
 4. Copy the template from `ai-engineering/tasks/templates/task.md` (or
    `tasks/templates/task.md` if working inside the `ai-engineering` repo

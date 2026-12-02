@@ -30,7 +30,7 @@ it at the start, delete it at the very end, after the report is written.
    completed phases.
 2. Pick the highest-priority unblocked task (explicit priority first,
    then dependencies, then the order given by the user).
-3. Branch from `origin/master` per `rules/git-workflow.md`, or check out
+3. Branch from `origin/<default>` per `rules/git-workflow.md`, or check out
    the task's existing branch.
 4. Run the task through `workflows/software-change.md` (or
    `workflows/project-build.md`) without pausing for phase approvals.
@@ -46,7 +46,7 @@ notes) and queue it as new task files. Do not invent features.
 
 ## Allowed without approval
 
-- Creating task branches from `origin/master` and switching between them.
+- Creating task branches from `origin/<default>` and switching between them.
 - Local commits on the task's own branch (commit before switching
   branches; never leave work uncommitted between tasks).
 - Running tests, builds, linters, static analysis, and the app locally.
@@ -56,7 +56,7 @@ notes) and queue it as new task files. Do not invent features.
 
 ## Never without approval
 
-- `git push`, merging, rebasing shared branches, committing to master,
+- `git push`, merging, rebasing shared branches, committing to the default branch,
   rewriting history, `reset --hard`, `clean`, deleting branches.
 - Destructive database commands (`migrate:fresh`, `db:wipe`, dropping
   tables), anything touching a production or shared database.

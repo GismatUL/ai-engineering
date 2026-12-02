@@ -24,7 +24,7 @@ Templates: @../../../templates/requirements-checklist.md,
 3. **Reconcile** — log owner/brief conflicts and decisions in the
    implementation report as they happen, not at the end.
 4. **Architecture → Implement** — on a `feature/` branch off
-   `origin/master`. Build workflows end to end; no mock data, no silently
+   `origin/<default>`. Build workflows end to end; no mock data, no silently
    dropped requirements.
 5. **Verify** — run every check the environment supports, including the
    two-user authorization check and an end-to-end run. Report only

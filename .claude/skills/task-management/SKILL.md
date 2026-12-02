@@ -13,8 +13,8 @@ Template: @../../../tasks/templates/task.md
 - Task files belong in the **host project's** `.claude/tasks/Pending/` and
   `.claude/tasks/Done/` (not inside this submodule) — see the rules file
   for why.
-- Every task gets its own branch off `origin/master` before any code is
-  touched — never work directly on master or reuse another task's branch.
+- Every task gets its own branch off `origin/<default>` before any code is
+  touched — never work directly on the default branch or reuse another task's branch.
   See `git-workflow.md` for naming (`feature/`, `bugfix/`, `hotfix/`,
   `chore/`, `refactor/`, `docs/`) and record the branch in the task file's
   `Branch:` field.

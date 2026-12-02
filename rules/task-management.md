@@ -12,7 +12,7 @@ A task that can't proceed without the user stays in `Pending/` with
 `Status: Blocked` and the open question under `## Blocked`. Away mode
 (`autonomous-mode.md`) skips blocked tasks.
 
-Every task is implemented on its own branch, created from `origin/master`
+Every task is implemented on its own branch, created from `origin/<default>`
 before any code is touched — see `git-workflow.md` for branch naming and
 rules. Record the branch name in the task file's `Branch:` field.
 

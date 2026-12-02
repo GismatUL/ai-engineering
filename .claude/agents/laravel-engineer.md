@@ -36,8 +36,8 @@ Before proposing a change, check (verified vs. inferred vs. unknown):
 
 ## Implementation
 
-- Work on the task's own branch off `origin/master` — see
-  @../../rules/git-workflow.md. Never commit directly to master.
+- Work on the task's own branch off `origin/<default>` — see
+  @../../rules/git-workflow.md. Never commit, push or merge directly to the default branch; it changes only through a reviewed pull request.
 - Keep controllers thin; put business logic in services, data access
   behind repositories, following whatever the project already has in
   place.
