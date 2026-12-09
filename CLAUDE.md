@@ -17,6 +17,9 @@ A Laravel/PHP specialization layer sits on top of that generic core: the
 `laravel-testing` skills, backed by `rules/laravel.md`, `rules/database.md`,
 `rules/testing.md`, and `rules/devops.md`.
 
+React / Next.js frontends follow `rules/frontend.md` (folder structure,
+thin routes, dependency direction).
+
 ## Core Principles
 
 - Understand the existing project before modifying code.
@@ -34,7 +37,9 @@ A Laravel/PHP specialization layer sits on top of that generic core: the
 - Never claim an external integration (email, payments, APIs) works without
   testing it against a safe target (see `rules/integrations.md`).
 - Every task is implemented on its own `feature/`/`bugfix/`/`hotfix/`/etc.
-  branch created from `origin/master` — never commit directly to master
+  branch created from `origin/<default>` (`main` or `master`) — never commit,
+  push or merge directly to it; it changes only through a pull request the
+  owner merges
   (see `rules/git-workflow.md`).
 
 ## Workflow

@@ -23,8 +23,8 @@ Follow `rules/autonomous-mode.md`.
   testing, review, and documentation.
 - Run tests and builds, fix failures, rerun. Never report a result you
   didn't observe.
-- Commit locally on each task's own branch from `origin/master`. Never
-  push, merge, touch master, run destructive commands, touch production,
+- Commit locally on each task's own branch from `origin/<default>`. Never
+  push, merge, touch the default branch, run destructive commands, touch production,
   deploy, or expose secrets.
 - If a decision is genuinely mine, write the question under the task's
   `## Blocked`, set `Status: Blocked`, and move on. Don't wait for me.

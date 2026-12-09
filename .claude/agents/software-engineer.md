@@ -55,8 +55,8 @@ When an assumption could affect correctness, verify it before implementation.
 
 ## Implementation Rules
 
-- Work on the task's own branch off `origin/master` — see
-  @../../rules/git-workflow.md. Never commit directly to master.
+- Work on the task's own branch off `origin/<default>` — see
+  @../../rules/git-workflow.md. Never commit, push or merge directly to the default branch; it changes only through a reviewed pull request.
 - Do not modify code before the investigation and plan are complete for complex tasks.
 - Do not rewrite unrelated code.
 - Do not introduce unnecessary abstractions.

@@ -77,6 +77,7 @@ prompt.
     `logging-and-monitoring.md`, `integrations.md`, `documentation.md`,
     `autonomous-mode.md`
   - Laravel/PHP: `laravel.md`, `database.md`, `testing.md`, `devops.md`
+  - React / Next.js frontend: `frontend.md`
 - **`workflows/software-change.md`** — the 8-phase process definition for
   changing existing code.
 - **`workflows/project-build.md`** — the process for building an
@@ -245,7 +246,7 @@ stuck run can still end.
 
 | Unattended, Claude may | Never, without you |
 |---|---|
-| create task branches from `origin/master` | push, merge, rebase, touch master |
+| create task branches from `origin/<default>` | push, merge, rebase, touch the default branch |
 | commit locally on the task branch | `reset --hard`, `clean`, delete branches |
 | run tests, builds, linters, the app | destructive DB commands, production data |
 | install from the lockfile | deploy, change CI/infra |
@@ -257,12 +258,15 @@ read `.claude/tasks/away-report-<date>.md`.
 
 ## Git workflow
 
-Every task gets its own branch, created from `origin/master`, named
+Every task gets its own branch, created from `origin/<default>` (`main` or
+`master`, whichever `origin/HEAD` points to), named
 `<type>/<slug>` — `feature/`, `bugfix/`, `hotfix/`, `chore/`, `refactor/`,
 or `docs/`. `/ai-engineering:new-task` creates the branch (`git fetch
-origin` + `git checkout -b <type>/<slug> origin/master`) as part of
+origin` + `git checkout -b <type>/<slug> origin/<default>`) as part of
 scaffolding the task file, and records it in the task's `Branch:` field.
-Nothing is ever committed directly to master. See `rules/git-workflow.md`.
+Nothing is ever committed, pushed or merged directly to the default
+branch: it changes only through a pull request that the owner reviews
+and merges. See `rules/git-workflow.md`.
 
 ## Example
 
@@ -321,6 +325,7 @@ rules/                       architecture, coding-standards, security,
                               logging-and-monitoring, integrations,
                               documentation, autonomous-mode
                               laravel, database, testing, devops
+                              frontend (React / Next.js)
 workflows/software-change.md the 8-phase process for changing code
 workflows/project-build.md   building an application from a brief
 prompts/project-bootstrap.md raw prompt the project-bootstrap skill runs
